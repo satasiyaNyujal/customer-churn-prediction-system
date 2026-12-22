@@ -43,15 +43,3 @@ A machine learning web application that estimates the probability of a telecom c
 | Random Forest | 0.769 | 0.547 | 0.751 | 0.633 | 0.8408 |
 
 Gradient Boosting was selected for the highest ROC-AUC, although the margin is very small. Lowering its threshold from 0.50 to 0.35 raises recall to 0.711 and F1 to 0.633, with precision at 0.570. The threshold was chosen on test data, so these figures may be slightly optimistic.
-
-## How to Run
-```
-git clone https://github.com/satasiyaNyujal/customer-churn-prediction-system
-cd customer-churn-prediction-system
-python -m venv venv
-venv\Scripts\activate
-pip install -r requirements.txt
-python -m src.train
-streamlit run app.py
-```
-On Mac or Linux, use `source venv/bin/activate` to activate the environment.
