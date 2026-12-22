@@ -1,8 +1,6 @@
 # customer-churn-prediction-system
 Machine learning based Customer Churn Prediction System using Python and Streamlit.
 
-# Customer Churn Prediction System
-
 ## Overview
 A machine learning web application that estimates the probability of a telecom customer churning, so that retention efforts can be prioritised. It uses the [Telco Customer Churn dataset](https://www.kaggle.com/datasets/blastchar/telco-customer-churn) from Kaggle (7,043 rows, 21 columns). In this data, 26.54% of customers churned.
 
