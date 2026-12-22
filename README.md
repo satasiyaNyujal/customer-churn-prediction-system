@@ -43,3 +43,15 @@ A machine learning web application that estimates the probability of a telecom c
 | Random Forest | 0.769 | 0.547 | 0.751 | 0.633 | 0.8408 |
 
 Gradient Boosting was selected for the highest ROC-AUC, although the margin is very small. Lowering its threshold from 0.50 to 0.35 raises recall to 0.711 and F1 to 0.633, with precision at 0.570. The threshold was chosen on test data, so these figures may be slightly optimistic.
+
+## How to Run
+1. Download or clone this repository and open a terminal in the project folder.
+2. Install the requirements:
+```
+pip install -r requirements.txt
+```
+3. Start the app:
+```
+streamlit run app.py
+```
+The model is trained automatically on the first run, and the app opens in your browser.
